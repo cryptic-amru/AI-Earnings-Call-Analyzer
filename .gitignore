@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env.example
+.ipynb_checkpoints/
+.vscode/
+.env
