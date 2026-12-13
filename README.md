@@ -266,6 +266,16 @@ Potential future enhancements include:
 
 ---
 
+# Limitations
+
+- Tested on a small sample (Larsen & Toubro Q1 and Q2 FY26); not yet validated across sectors or company types.
+- Extracted figures are LLM-generated and have not been systematically checked against source filings. Always verify against the original transcript.
+- Transcripts are split into fixed 8,000-character chunks with no overlap, so a chunk boundary can cut a sentence in half.
+- Company and quarter are read from the PDF filename, so files must be named like `Company Name Q2 FY26.pdf`.
+- Runs on the Gemini free tier, so large batches can hit rate limits.
+  
+---
+
 # Disclaimer
 
 This project is intended solely for educational and research purposes.
