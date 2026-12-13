@@ -42,22 +42,36 @@ def main():
         chunks = chunk_text(cleaned_text, chunk_size=8000) 
         print(f"Number of chunks: {len(chunks)}")
         
-        all_summaries = []
+        
+		all_summaries = []
+		failed_chunks = []
+		
+		for index, chunk in enumerate(chunks):
+		
+		    print(f"Processing chunk {index + 1} of {len(chunks)}...")
+		
+		    summary = summarize_chunk(chunk)
+		
+		    if summary is not None and summary.strip():
+		        all_summaries.append(summary)
+		    else:
+		        failed_chunks.append(index + 1)
+		        print(f"Chunk {index + 1} failed.")
+		
+		# Stop if even one chunk failed
+		if failed_chunks:
+		    print("\n❌ Report generation cancelled.")
+		    print(f"Failed chunks: {failed_chunks}")
+		    print("Please rerun the transcript to generate a complete report.")
+		    continue
+		
+		if len(all_summaries) != len(chunks):
+		    print("\n❌ Summary count does not match chunk count.")
+		    print("Report generation cancelled.")
+		    continue
+		
+		print("\nAll chunks processed successfully!")
 
-        for index, chunk in enumerate(chunks):
-
-            print(f"Processing chunk {index + 1} of {len(chunks)}...")
-
-            summary = summarize_chunk(chunk)
-
-            if summary is not None:
-                all_summaries.append(summary)
-
-        if not all_summaries:
-            print("No summaries were generated.")
-            continue
-
-        print("\nAll chunks processed successfully!")
 
         combined_summary = "\n\n".join(all_summaries)
 
