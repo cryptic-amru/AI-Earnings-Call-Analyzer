@@ -70,12 +70,13 @@ def main():
             continue
 
         data = parse_response(final_summary)
-        data["company"] = company_name
-        data["quarter"] = quarter_name
         
         if data is None:
             print("Failed to parse response.")
             continue
+        
+        data["company"] = company_name
+        data["quarter"] = quarter_name
 
         analysis = analyze(data)
 
