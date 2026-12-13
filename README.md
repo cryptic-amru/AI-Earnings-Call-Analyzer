@@ -12,7 +12,6 @@ Transform earnings call transcripts into institutional-quality equity research r
 ![Gemini](https://img.shields.io/badge/Google-Gemini_2.5_Flash-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-</div>
 
 ---
 
@@ -170,7 +169,7 @@ AI-Earnings-Call-Analyzer/
 Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/AI-Earnings-Call-Analyzer.git
+git clone https://github.com/cryptic-amru/AI-Earnings-Call-Analyzer.git
 ```
 
 Move into the project
@@ -277,7 +276,7 @@ The generated reports should not be interpreted as financial or investment advic
 
 # Author
 
-**Amru**
+**Amrutaansh Agarwal**
 
 BBA Finance Graduate  
 CFA Level II Candidate  
