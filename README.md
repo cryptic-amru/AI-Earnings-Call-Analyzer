@@ -252,6 +252,28 @@ A Quarter-over-Quarter comparison report will automatically be generated.
 
 ---
 
+## Performance Validation
+
+The analyzer was benchmarked against 45 pages of Larsen & Toubro earnings call transcripts covering Q1 and Q2 FY26.
+
+| Benchmark | Result |
+|---|---|
+| Earnings call transcripts analyzed | 2 |
+| Transcript pages processed | 45 |
+| Core financial KPIs correctly extracted | 14/14 |
+| Core KPI numerical accuracy | 100% |
+| Broader financial and guidance field accuracy | 88% (22/25) |
+
+---
+
+### Known Limitations
+
+- Potential misclassification of accounting metrics, such as operating cash flow and free cash flow.
+- Occasional ambiguity between consolidated and segment-level financial metrics.
+- Benchmark results are based on one company across two quarters and may not generalize to other companies.
+
+---
+
 # Future Improvements
 
 Potential future enhancements include:
